@@ -5,8 +5,8 @@ repository so the app's source can stay private while GitHub Pages serves these 
 
 | Page | URL | Used for |
 | --- | --- | --- |
-| `index.html` | https://range.myfantu.com/ | App Store Connect: Privacy Policy URL |
-| `support.html` | https://range.myfantu.com/support.html | App Store Connect: Support URL |
+| `index.html` | https://myrange.myfantu.com/ | App Store Connect: Privacy Policy URL |
+| `support.html` | https://myrange.myfantu.com/support.html | App Store Connect: Support URL |
 
 Both fields are required; a submission cannot go ahead without them.
 
